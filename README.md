@@ -14,7 +14,7 @@ A linked title opens the project. Planned entries have no results yet.
 | --- | --- | --- | --- |
 | 01 | 2026-12-26 | [Automatic Cooling Pump Control](01-Automatic-Cooling-Pump-Control/) | Offline tests passed · V20 validation pending |
 | 02 | 2026-12-27 | [Dual Pump Automatic Failover System](02-Dual-Pump-Automatic-Failover-System/) | Offline tests passed · V20 validation pending |
-| 03 | 2026-12-28 | Intelligent Server Rack Temperature Control | Planned |
+| 03 | 2026-12-28 | [Intelligent Server Rack Temperature Control](03-Intelligent-Server-Rack-Temperature-Control/) | Offline tests passed · V20 validation pending |
 | 04 | 2026-12-29 | Cooling Water Leakage Detection | Planned |
 | 05 | 2026-12-30 | Automatic Chiller Sequencing System | Planned |
 | 06 | 2026-12-31 | Liquid Cooling Flow and Pressure Control | Planned |
