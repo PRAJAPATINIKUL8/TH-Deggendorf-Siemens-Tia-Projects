@@ -4,7 +4,7 @@ Nikul Prajapati , M.Sc. Electrical Engineering and Information Technology (Autom
 
 ## Project description
 
-These simulations use synthetic process signals to compare cooling control strategies. Each case reports offline results and keeps source code private.
+These simulations use synthetic process signals to compare cooling and emergency-power control strategies. Each case reports offline results and keeps source code private.
 
 ## Projects
 
@@ -16,6 +16,7 @@ These simulations use synthetic process signals to compare cooling control strat
 | 04 | [Cooling water leakage detection](04-Cooling-Water-Leakage-Detection/) | Flow-imbalance alarm at 64 s in the standard case and 65 s under stress; transient rejected. | [Replay](04-Cooling-Water-Leakage-Detection/replay.gif) · [Dashboard](04-Cooling-Water-Leakage-Detection/dashboard.png) |
 | 05 | [Automatic chiller sequencing](05-Automatic-Chiller-Sequencing-System/) | Stress replay measured 65 kW peak and 985 kW·s cumulative unmet load. | [Replay](05-Automatic-Chiller-Sequencing-System/replay.gif) · [Dashboard](05-Automatic-Chiller-Sequencing-System/dashboard.png) |
 | 06 | [Liquid cooling flow and pressure control](06-Liquid-Cooling-Flow-and-Pressure-Control/) | Coordinated control measured 1,579 L/min·s cumulative unmet flow and 2.928 bar mean pressure. | [Replay](06-Liquid-Cooling-Flow-and-Pressure-Control/replay.gif) · [Dashboard](06-Liquid-Cooling-Flow-and-Pressure-Control/dashboard.png) |
+| 07 | [UPS and emergency power management](07-UPS-and-Emergency-Power-Management/) | Stress replay measured 88% minimum battery, 130 kW·s cumulative unserved load, and zero source-exclusivity violations. | [Replay](07-UPS-and-Emergency-Power-Management/replay.gif) · [Dashboard](07-UPS-and-Emergency-Power-Management/dashboard.png) |
 
 The public folders contain only case-study summaries and watermarked previews. Source code and tests remain private.
 
